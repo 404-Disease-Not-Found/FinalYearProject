@@ -128,7 +128,7 @@ body {
 }
 
 .hero-text h1 {
-    font-size: clamp(32px, 9vw, 43px);
+    font-size: clamp(32px, 9vw, 43px); /* this is a responsive font size */
     line-height: 1.12;
     font-weight: 800;
     letter-spacing: -1.5px;
@@ -146,3 +146,4 @@ body {
     font-size: 13px;
     line-height: 1.7;
 }
+
