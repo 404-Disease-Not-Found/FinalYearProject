@@ -337,3 +337,44 @@ body {
     pointer-events: none;
 }
 
+/* Scanner additions */
+.scan-label {
+    position: absolute;
+    bottom: -15px;
+    right: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    border: 1px solid rgba(155, 227, 106, 0.35);
+    border-radius: 20px;
+    background: rgba(5, 35, 19, 0.8);
+    color: var(--bright-green);
+    font-size: 9px;
+    font-weight:  600;
+    letter-spacing: 0.7px;
+
+}
+
+.scan-system {
+    position: absolute;
+    z-index: 5;
+    left: 0;
+    bottom: -15px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    color: rgba(218, 239, 207, 0.75);
+    font-size: 7px;
+    letter-spacing: 0.8px;
+}
+
+.scan-status {
+    color: var(--bright-green);
+}
+
+.scan-status i {
+    margin-right: 4px;
+    font-size: 6px;
+}
