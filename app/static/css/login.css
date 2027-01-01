@@ -716,3 +716,18 @@ body {
 .text-switch i {
     margin-left: 4px;
 }
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 22px;
+    padding: 8px 0;
+    border: 0;
+    background: transparent;
+    color: var(--primary-green);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
