@@ -4,7 +4,7 @@
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{% block title %}{% endblock %}</title>
-    <link rel="icon" type="image/x-icon" href="{{ url_for('static', path='img/favicon.ico')}}">
+    <link id="favicon" rel="icon" type="image/x-icon" href="{{ url_for('static', path='img/fav.png')}}">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
 
     <!-- Usual bootstrap css, bootstrap js, jquery and material symbols -->
@@ -23,7 +23,13 @@
 
 
     <!-- Custom css for the page -->
-    {% block external_css %}{% endblock %}
+    {% block external_css %}
+    <style>
+        .favicon {
+            background: transparent;
+        }
+    </style>
+    {% endblock %}
 
     <!-- page specific internal css-->
     {% block internal_css %}{% endblock %}

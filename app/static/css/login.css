@@ -777,3 +777,18 @@ body {
     transform: translateY(-4px);
     box-shadow: 0 7px 15px rgba(0, 0, 0, 0.12);
 }
+
+.register-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 25px;
+    padding: 13px;
+    background: #E9EEDC;
+    border-radius: 12px;
+    color: var(--primary-green);
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: center;
+}
