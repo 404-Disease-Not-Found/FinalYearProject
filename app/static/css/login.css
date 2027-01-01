@@ -782,7 +782,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 3px;
     margin-top: 25px;
     padding: 13px;
     background: #E9EEDC;
@@ -791,6 +791,10 @@ body {
     font-size: 12px;
     line-height: 1.5;
     text-align: center;
+}
+
+.register-note i {
+    font-size: 25px;
 }
 
 /* -------------------- Testing Grounds ------------------------ */
