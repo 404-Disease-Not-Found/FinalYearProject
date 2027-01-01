@@ -491,3 +491,50 @@ body {
     color: white;
     margin-top: 25px;
 }
+
+/* ------ Authentication Section ------ */
+.auth-card {
+    position: relative;
+    z-index: 5;
+    padding: 26px 20px 30px;
+    background: var(--cream);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+    margin-top: 0;
+    /* display: none; */
+}
+
+.auth-tabs {
+    display: flex;
+    padding: 5px;
+    background: #E9E9D7;
+    border-radius: 50px;
+    margin-bottom: 30px;
+}
+
+.auth-tab {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 14px 8px;
+    border: none;
+    border-radius: 40px;
+    background: transparent;
+    color: var(--text-dark);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.35s ease, color 0.35s ease, transform 0.25s ease, box-shadow 0.35s ease;
+}
+
+.auth-tab.active {
+    background: linear-gradient(135deg, #247A3F, #0F4D2A);
+    color: white;
+    box-shadow: 0 6px 15px rgba(20, 90, 46, 0.25);
+}
+
+.auth-tab:active {
+    transform: scale(0.97);
+}
