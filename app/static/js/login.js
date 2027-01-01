@@ -42,4 +42,17 @@ document.addEventListener('DOMContentLoaded', () => {
     loginTab.addEventListener('click', () => switchForm('login')); //apply switchForm to the tabs and the forms will be sorted anyways
     registerTab.addEventListener('click', () => switchForm('register'));
 
+    // code to allow switching tabs for switch-prompt text (refer to login.html if confused)
+    document.querySelectorAll('[data-switch]').forEach(button => {
+        button.addEventListener('click', () => {
+            switchForm(button.dataset.switch);
+        });
+    });
+
+    // toggle password visibility
+    
+
+    // default to login form on page load
+    switchForm('login');
+
 });
