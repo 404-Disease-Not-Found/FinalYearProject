@@ -34,7 +34,7 @@ body {
     width: 100%;
     max-width: 540px;
     margin: 0 auto;
-    padding: 20px 16px 40px;
+    padding: 12px 10px 30px;
     display: flex;
     flex-direction: column;
     gap: 0;
@@ -256,3 +256,44 @@ body {
         opacity: 0;
     }
 }
+
+/* Scanner rings */
+.scan-ring {
+    position: absolute;
+    width: 235px;
+    height: 235px;
+    border: 1px solid rgba(155, 227, 106, 0.12);
+    border-radius: 50%;
+    box-shadow: 0 0 25px rgba(155, 227, 106, 0.16), inset 0 0 25px rgba(155, 227, 106, 0.12);
+    animation: scanPulse 4s ease-in-out infinite;
+    z-index: 1;
+    border-color: rgba(155, 227, 106, 0.55);
+}
+
+@keyframes scanPulse{
+    0%, 100% {
+        transform: scale(0.95);
+        opacity: 0.5;
+    }
+
+    50% {
+        transform: scale(1.05);
+        opacity: 1;
+    }
+}
+
+.scan-ring::before, .scan-ring::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(155, 227, 106, 0.25);
+    border-radius: 50%;
+}
+
+.scan-ring::before {
+    inset: 15px;
+}
+
+.scan-ring::after {
+    inset: 30px;
+}
+
