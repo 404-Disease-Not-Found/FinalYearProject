@@ -792,3 +792,22 @@ body {
     line-height: 1.5;
     text-align: center;
 }
+
+/* -------------------- Testing Grounds ------------------------ */
+.auth-page, .auth-card {
+    display: block;
+    margin-top: 0;
+    animation: authAppear 0.45s ease;
+}
+
+@keyframes authAppear {
+    from { 
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
