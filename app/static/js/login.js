@@ -24,22 +24,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // implementation of tab and hence, form switching
     function switchForm(formType) {
-        const showLogin = formType === 'login';
+        const showLogin = formType === 'login'; // gives boolean value
 
-        loginTab.classList.toggle('active', showLogin);
+        loginTab.classList.toggle('active', showLogin); // adds or remove active class to tabs
         registerTab.classList.toggle('active', !showLogin);
 
-        loginTab.setAttribute('aria-selected', String(showLogin));
+        loginTab.setAttribute('aria-selected', String(showLogin)); // sets aria-selected to true or false for tabs
         registerTab.setAttribute('aria-selected', String(!showLogin));
 
-        loginForm.hidden = !showLogin;
+        loginForm.hidden = !showLogin; // forms hidden when appropriate
         registerForm.hidden = showLogin;
 
-        loginForm.classList.toggle('active', showLogin);
+        loginForm.classList.toggle('active', showLogin); // active class for forms added or removed accordingly
         registerForm.classList.toggle('active', !showLogin);
     }
 
-    loginTab.addEventListener('click', () => switchForm('login'));
+    loginTab.addEventListener('click', () => switchForm('login')); //apply switchForm to the tabs and the forms will be sorted anyways
     registerTab.addEventListener('click', () => switchForm('register'));
 
 });
