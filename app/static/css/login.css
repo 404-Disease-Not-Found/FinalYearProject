@@ -501,7 +501,7 @@ body {
     border-radius: 28px;
     box-shadow: var(--shadow);
     margin-top: 0;
-    /* display: none; */
+    display: none;
 }
 
 .auth-tabs {
@@ -794,7 +794,7 @@ body {
 }
 
 /* -------------------- Testing Grounds ------------------------ */
-.auth-page, .auth-card {
+.auth-page.auth-mode .auth-card {
     display: block;
     margin-top: 0;
     animation: authAppear 0.45s ease;
@@ -810,4 +810,13 @@ body {
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+.auth-page.auth-mode .hero-section {
+    display: none;
+}
+
+.hero-features .feature {
+    min-height: 78px;
+    justify-content: center;
 }
