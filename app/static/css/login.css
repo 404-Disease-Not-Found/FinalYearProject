@@ -34,7 +34,7 @@ body {
     width: 100%;
     max-width: 540px;
     margin: 0 auto;
-    padding: 12px 10px 30px;
+    padding: 12px 10px 12px;
     display: flex;
     flex-direction: column;
     gap: 0;
@@ -366,7 +366,7 @@ body {
     flex-direction: column;
     gap: 5px;
     color: rgba(218, 239, 207, 0.75);
-    font-size: 7px;
+    font-size: 9px;
     letter-spacing: 0.8px;
 }
 
@@ -409,4 +409,64 @@ body {
     font-size: 11px;
     line-height: 1.5;
     font-weight: 500;
+}
+
+/* Key Points */
+.get-started-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 28px;
+    text-align: center;
+}
+
+#getStarted {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-width: 190px;
+    padding: 15px 25px;
+    border: 1px solid rgba(155, 227, 106, 0.55);
+    border-radius: 40px;
+    background: linear-gradient(135deg, #9BE36A, #65B94F);
+    color: #082719;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 0.2px;
+    cursor: pointer;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.22), 0 0 18px rgba(155, 227, 106, 0.14);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, filter 0.25s ease;
+}
+
+#getStarted i {
+    font-size: 13px;
+    transition: transform 0.25s ease-in;
+}
+
+#getStarted:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.06);
+    box-shadow: 0 12px 26px rgba(0, 0, 0, 0.25), 0 0 24px rgba(155, 227, 106, 0.25);
+}
+
+#getStarted:hover {
+    transform: translateX(5px);
+}
+
+#getStarted:active {
+    transform: translateY(-1px) scale(0.98);
+}
+
+#getStarted:focus-visible {
+    outline: 3px solid #FFFFFF;
+    outline-offset: 4px;
+}
+
+.get-started-container p {
+    color: #D3E3D2;
+    font-size: 13px;
+    line-height: 1.5;
 }
