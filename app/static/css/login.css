@@ -470,3 +470,24 @@ body {
     font-size: 13px;
     line-height: 1.5;
 }
+
+.hero-footer {
+    margin-top: 10px;
+    color: var(--bright-green);
+    font-size: 12px;
+    font-style: italic;
+    letter-spacing: 0.3px;
+    text-align: center;
+}
+
+.hero-footer-watermark {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-footer-watermark span {
+    color: white;
+    margin-top: 25px;
+}
