@@ -731,3 +731,49 @@ body {
     font-weight: 700;
     cursor: pointer;
 }
+
+/* ------ Social Media ------ */
+.social-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0 20px;
+}
+
+.social-divider span {
+    flex: 1;
+    height: 1px;
+    background: #D4D8C9;
+}
+
+.social-divider p {
+    color: var(--text-muted);
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.socialmedia-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #E0E2D5;
+    border-radius: 50%;
+    background: #FFFDF5;
+    color: var(--forest);
+    font-size: 19px;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.social-icon:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 7px 15px rgba(0, 0, 0, 0.12);
+}
