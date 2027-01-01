@@ -50,7 +50,24 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     // toggle password visibility
-    
+    document.querySelectorAll('.password-toggle').forEach(button => {   // find all toggle buttons
+        button.addEventListener('click', () => {    // listen for clicks
+            const targetId = button.dataset.target;     // identify password field, loginPassword or registerPassword
+            const passwordInput = document.getElementById(targetId);    // get the element of that field
+            const icon = button.querySelector('i');     // get the icon as well as it will be toggled
+
+            if (!passwordInput || !icon) return;    // if neither exist we must return
+
+            const isPassword = passwordInput.type === 'password';   // boolean to help us determine the field type...text(visible) or password(dots)
+            passwordInput.type = isPassword ? 'text' : 'password';  // if isPassword is true, change the type to text and vice versa applies
+
+            icon.classList.toggle('fa-eye', !isPassword);   // if the type is text then fa-eye is removed
+            icon.classList.toggle('fa-eye-slash', isPassword);  // if the type is password then fa-eye-slash is added
+            button.setAttribute('aria-label', isPassword ? 'Hide password' : "Show Password"    // when the password is hidden, the button shows is and vice versa
+
+            );
+        });
+    });
 
     // default to login form on page load
     switchForm('login');
