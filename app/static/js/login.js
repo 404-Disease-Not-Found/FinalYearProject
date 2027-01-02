@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const registerForm = document.getElementById('registerForm');
 
     // apply navigation from landing page to login/register and vice versa
-    if (getStarted && authPage) {
+    if (getStarted && authPage && toLanding) {
         getStarted.addEventListener('click', () => {
             authPage.classList.add('auth-mode');
             window.scrollTo({top: 0, behaviour: 'smooth' });
